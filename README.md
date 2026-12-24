@@ -1,3 +1,3 @@
 # Flowers
 flowers
-[Flowers](images/DSC02161.JPG)
+![Flowers](images/DSC02161.JPG)
