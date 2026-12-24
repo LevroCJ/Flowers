@@ -1,3 +1,3 @@
 # Flowers
 flowers
-![Flowers](images/DSC02161.JPG)
+![Flowers](https://raw.githubusercontent.com/LevroCJ/Flowers/main/images/DSC02161.JPG)
